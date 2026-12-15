@@ -1,0 +1,45 @@
+#display {
+    border: solid grey;
+    border-width: 2px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    width: 250px;
+    height: 30px;
+    font-size: large;
+}
+
+#calculator {
+    display: flex;
+    flex-wrap: wrap;
+    width: 259px;
+    height: 320px;
+    padding: 8px;
+    border: solid 3px grey;
+    border-radius: 10px;
+    background-color: navajowhite;
+}
+
+.buttons {
+    width: 60px;
+    height: 50px;
+    margin: 2px;
+    font-size: large;
+}
+
+#clear,
+#delete {
+    width: 92px;
+}
+
+#zero,
+#equals {
+    width: 124px;
+}
+
+h1 {
+    display: flex;
+    justify-content: center;
+}
