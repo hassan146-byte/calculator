@@ -1,39 +1,39 @@
 function add(a, b) {
-    return a + b; 
+    return Number(a) + Number(b);
 }
 
 function subtract(a, b) {
-    return a - b;
+    return Number(a) - Number(b);
 }
 
 function multiply(a, b) {
-    return a * b;
+    return Number(a) * Number(b);
 }
 
 function divide(a, b) {
-    return a / b;
+    return Number(a) / Number(b);
 }
 
-let numberOne = "";
+let numberOne = [];
 let operator;
-let numberTwo = ""; 
+let numberTwo = [];
 
-function operate(firstNum, operator, secondNum) {
-    switch (operator) {
-        case 'add':                 //replace with add button from html 
-            add(firstNum, secondNum);
-            break;
-        case 'subtract':            //replace with subtract button from html
-            subtract(firstNum, secondNum);
-            break;
-        case 'multiply':            //replace with multiply button from html
-            multiply(firstNum, secondNum);
-            break;
-        case 'divide':              //replace with divide button from html
-            divide(firstNum, secondNum);
-            break;
+function operate() {
+    const display = document.getElementById("display");
+
+    if (operator === "+") {
+        display.textContent = add(numberOne, numberTwo);
+    }   
+    else if (operator === "-") {
+        display.textContent = subtract(numberOne, numberTwo);
     }
-}
+    else if (operator === "X") {
+        display.textContent = multiply(numberOne, numberTwo);
+    }
+    else if (operator === "/") {
+        display.textContent = divide(numberOne, numberTwo);
+    }
+} 
 
 function digit(x) {
     const pressedNumber = x;
@@ -41,9 +41,51 @@ function digit(x) {
 
     if (display.textContent === "0") {
         display.textContent = pressedNumber;
-    }   else {
+    } else {
         display.textContent += pressedNumber;
     }
-    
-    numberOne += pressedNumber.toString();
+
+    if (display.textContent.includes("X") || 
+        display.textContent.includes("/") || 
+        display.textContent.includes("-") || 
+        display.textContent.includes("+")) {
+        numberTwo += pressedNumber
+    } else {
+        numberOne += pressedNumber;
+    }
+    console.log(numberOne);
+    console.log(numberTwo);
 }
+
+function updateOperator(symbol) {
+    operator = symbol;
+    const display = document.getElementById("display");
+
+    display.textContent += operator;
+    console.log(operator);
+}
+
+function clearAll() {
+    const display = document.getElementById("display");
+    display.textContent = 0;
+    numberOne = [];
+    numberTwo = [];
+}
+
+function deleteNum() {
+    const display = document.getElementById("display");
+    
+    if (display.textContent.includes("X") || 
+    display.textContent.includes("/") || 
+    display.textContent.includes("-") || 
+    display.textContent.includes("+")) {
+        numberTwo = numberTwo.slice(0, -1);
+    } else {
+        numberOne = numberOne.slice(0, -1);
+    }
+    
+    display.textContent = display.textContent.slice(0, -1);
+    console.log(numberOne);
+    console.log(numberTwo);
+} 
+

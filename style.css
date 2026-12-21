@@ -7,8 +7,8 @@
     justify-content: end;
     align-items: center;
     width: 250px;
-    height: 30px;
-    font-size: large;
+    height: 50px;
+    font-size: xx-large;
 }
 
 #calculator {
@@ -40,6 +40,11 @@
 }
 
 h1 {
+    display: flex;
+    justify-content: center;
+}
+
+#container {
     display: flex;
     justify-content: center;
 }

@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,28 +8,32 @@
     <link rel="stylesheet" href="style.css">
     <script src="calculator.js"></script>
 </head>
+
 <body>
     <h1>Web Calculator</h1>
-    
-    <div id="calculator">
-        <div id="display">0</div>
-        <button id="clear" class="buttons">Clear</button>
-        <button class="buttons" id="delete">Delete</button>
-        <button class="buttons">/</button>
-        <button class="buttons" onclick="digit(7)">7</button>
-        <button class="buttons" onclick="digit(8)">8</button>
-        <button class="buttons" onclick="digit(9)">9</button>
-        <button class="buttons">X</button>
-        <button class="buttons" onclick="digit(4)">4</button>
-        <button class="buttons" onclick="digit(5)">5</button>
-        <button class="buttons" onclick="digit(6)">6</button>
-        <button class="buttons">-</button>
-        <button class="buttons" onclick="digit(1)">1</button>
-        <button class="buttons" onclick="digit(2)">2</button>
-        <button class="buttons" onclick="digit(3)">3</button>
-        <button class="buttons">+</button>
-        <button class="buttons" id="zero" onclick="digit(0)">0</button>
-        <button class="buttons" id="equals">=</button>
+
+    <div id="container">
+        <div id="calculator">
+            <div id="display">0</div>
+            <button id="clear" class="buttons" onclick="clearAll()">AC</button>
+            <button class="buttons" id="delete" onclick="deleteNum()">Delete</button>
+            <button class="buttons" id="divide" onclick="updateOperator('/')">/</button>
+            <button class="buttons" onclick="digit(7)">7</button>
+            <button class="buttons" onclick="digit(8)">8</button>
+            <button class="buttons" onclick="digit(9)">9</button>
+            <button class="buttons" id="multiply" onclick="updateOperator('X')">X</button>
+            <button class="buttons" onclick="digit(4)">4</button>
+            <button class="buttons" onclick="digit(5)">5</button>
+            <button class="buttons" onclick="digit(6)">6</button>
+            <button class="buttons" id="subtract" onclick="updateOperator('-')">-</button>
+            <button class="buttons" onclick="digit(1)">1</button>
+            <button class="buttons" onclick="digit(2)">2</button>
+            <button class="buttons" onclick="digit(3)">3</button>
+            <button class="buttons" id="add" onclick="updateOperator('+')">+</button>
+            <button class="buttons" id="zero" onclick="digit(0)">0</button>
+            <button class="buttons" id="equals" onclick="operate()">=</button>
+        </div>
     </div>
 </body>
+
 </html>
