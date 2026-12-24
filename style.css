@@ -1,21 +1,36 @@
 #display {
-    border: solid grey;
-    border-width: 2px;
     margin-top: 10px;
-    margin-bottom: 10px;
     display: flex;
     justify-content: end;
     align-items: center;
     width: 250px;
     height: 50px;
     font-size: xx-large;
+    overflow-x: auto;
+}
+
+#history {
+    display: flex;
+    width: 250px;
+    height: 30px;
+    justify-content: end;
+    font-size: large;
+    align-items: center;
+}
+
+#screen {
+    background-color: azure;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border: solid grey;
+    border-width: 2px;
 }
 
 #calculator {
     display: flex;
     flex-wrap: wrap;
     width: 259px;
-    height: 320px;
+    height: 420px;
     padding: 8px;
     border: solid 3px grey;
     border-radius: 10px;
@@ -47,4 +62,6 @@ h1 {
 #container {
     display: flex;
     justify-content: center;
+    align-items: center;
 }
+
