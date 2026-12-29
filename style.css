@@ -57,11 +57,31 @@
 h1 {
     display: flex;
     justify-content: center;
+    font-size: xxx-large;
 }
 
 #container {
     display: flex;
     justify-content: center;
-    align-items: center;
 }
 
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 100%;
+    background-color: mediumaquamarine;
+}
+
+html {
+    height: 100%;
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  padding: 3px;
+  background-color: rebeccapurple;
+  color: white;
+  font-size: x-large;
+}

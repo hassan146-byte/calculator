@@ -31,25 +31,25 @@ function operate() {
     const display = document.getElementById("display");
 
     if (operator === "+") {
-        display.textContent = add(numberOne, numberTwo).toPrecision(5);
+        display.textContent = add(numberOne, numberTwo).toPrecision(5).replace(/\.?0+$/,"");
         result = display.textContent;
         numberOne = Number(display.textContent);
         numberTwo = [];
     }   
     else if (operator === "-") {
-        display.textContent = subtract(numberOne, numberTwo).toPrecision(5);
+        display.textContent = subtract(numberOne, numberTwo).toPrecision(5).replace(/\.?0+$/,"");
         result = display.textContent;
         numberOne = Number(display.textContent);
         numberTwo = [];
     }
     else if (operator === "x") {
-        display.textContent = multiply(numberOne, numberTwo).toPrecision(5);
+        display.textContent = multiply(numberOne, numberTwo).toPrecision(5).replace(/\.?0+$/,"");
         result = display.textContent;
         numberOne = Number(display.textContent);
         numberTwo = [];
     }
     else if (operator === "/") {
-        display.textContent = divide(numberOne, numberTwo).toPrecision(5);
+        display.textContent = divide(numberOne, numberTwo).toPrecision(5).replace(/\.?0+$/,"");
         result = display.textContent;
         numberOne = Number(display.textContent)
         numberTwo = [];
